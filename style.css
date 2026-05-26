@@ -1,0 +1,224 @@
+@charset "UTF-8";
+/* Color Theme Swatches in Hex */
+.Doação-Legal-3-hex { color: #9a05c7; }
+.Doação-Legal-5-hex { color: #f29cfa; }
+.Doação-Legal-4-hex { color: #058a13; }
+.Doação-Legal-5-hex { color: #9fe5a6; }
+
+@import url('https://fonts.googleapis.com/css2?family= Lilita +One & display=swap');
+
+@font-face {
+    font-family: Milk;
+    src: url('MilkyNice-Clean.ttf') format('truetype'), url('MilkyNice-Clean.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    font-size: clamp (0.9rem, 1vw, 1.5rem);
+}
+header {
+    background-image: linear-gradient(to right, #f29cfa, #9a05c7, #f29cfa );
+    text-align: center;
+    padding: 0px;
+    width: 100%;
+    height: 80px;
+}
+footer{
+    background-color: #9fe5a6;
+    text-align: center;
+    color: #058a13;
+    width: 100%;
+    height: 60px;
+    padding: 0px;
+    position: fixed;
+    bottom: 0px;
+}
+footer > p{
+    margin: 0px;
+}
+main{
+    text-align: center;
+    width: 100%;
+}
+section{
+    text-align: center;
+    width: 100%;
+}
+nav{
+    text-align: center;
+    overflow: auto;
+    background-color: #9fe5a6;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%; 
+}
+nav a{
+    margin-right: 30px;
+}
+nav > a::after{
+    content: none;
+}
+nav > a::before{
+    content: none;
+}
+nav > a:hover{
+    background-color: #058a13;
+    color: #9fe5a6;
+}
+a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    color:#058a13;
+    font-size: clamp(1rem, 1.4vw, 2.3rem);
+}
+a:visited{
+    color: #058a13;
+}
+a:active{
+    color: #9a05c7 ;
+}
+a::after{
+    content: '⇦';
+    text-decoration: none;
+    font-weight: normal;
+    color: #058a13;
+}
+a::before{
+    content: '⇨';
+    text-decoration: none;
+    font-weight: normal;
+    color: #058a13;
+}
+.especialacima::after{
+    content: none;
+}
+.especialacima::before{
+    content: '🔝';
+    text-decoration: none;
+    font-weight: normal;
+    color: #058a13;
+}
+.especialtopo::before{
+    content: none;
+}
+.especialtopo::after{
+    content: none;
+}
+h1{
+    text-align: center;
+    color: #9a05c7;
+    font-family:'Times New Roman', Times, serif ;
+    font-weight: normal;
+    font-size: clamp(1.2rem, 2.2vw, 4rem);
+}
+#unico{
+    text-decoration: none;
+    color: white;
+    font-size: clamp(1.5rem, 3vw, 6rem);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin: 0;
+    padding: 12px 1px 1px 1px;
+}
+div.galeria{
+    background-color: #f29cfa;
+    width: 290px;
+    height: auto;
+    margin: 5px;
+    border: 1px solid black;
+    display: inline-block;
+    text-align: left;
+    color: black;
+}
+div.galeria img{
+    max-width: 90%;
+    height: auto;
+}
+div.galeria p{
+    text-align: center;
+}
+div.galeria ol{
+    font-weight: bold;
+}
+div.galeria:hover{
+    background-color:#9a05c7;
+    color: white;
+}
+div.galeria > h2{
+    text-align: center;
+    background-color: #9fe5a6;
+    color: #058a13;
+    font-size: clamp(1.1rem, 1.8vw, 2.8rem);
+}
+img.inicio {
+    max-width: 100%;
+    height: auto;
+}
+
+.conteiner{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-bottom: 44.5%;
+}
+
+.responsive-iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+.dropbtn {
+    background-color:transparent;
+    color:#058a13;
+    font-weight: bold;
+    font-size: clamp(1.5rem, 2vw, 3rem);
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #9fe5a6;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content a::after {
+    content: none;
+}
+.dropdown-content a::before {
+    content: none;
+}
+.dropdown-content a:hover {
+    background-color: #058a13;
+    color: #9fe5a6;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown:hover .dropbtn {
+    background-color:  #9fe5a6;
+}
+.centro{
+    text-align: center;
+}
+
+
